@@ -1,14 +1,15 @@
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-        Map<Integer,Integer> mp=new HashMap<>();
+        HashMap<Integer,Integer> mp =new HashMap<>();
+        int sum=0;
         for(int i=0;i<nums.length;i++){
-            int rem=target-nums[i];
-            if(mp.containsKey(rem)){
-                return new int [] {mp.get(rem),i};
+            int diff=target-nums[i];
+            if(mp.containsKey(diff)){
+                int index=mp.get(diff);
+                return new int[]{index,i};
             }
             mp.put(nums[i],i);
         }
-        return new int [] {};
-        
+        return new int[]{-1,-1};
     }
 }
