@@ -1,23 +1,37 @@
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
 class Solution {
-    public void dfs(TreeNode node, int level, List<List<Integer>> ans) {
-        if (node == null) return;
-
-        // Create a new sublist when visiting a level for the first time
-        if (ans.size() == level) {
-            ans.add(new ArrayList<>());
-        }
-
-        // Add the current node's value to its level list
-        ans.get(level).add(node.val);
-
-        // Recurse for left and right children at the next depth level
-        dfs(node.left, level + 1, ans);
-        dfs(node.right, level + 1, ans);
-    }
-
     public List<List<Integer>> levelOrder(TreeNode root) {
-        List<List<Integer>> ans = new ArrayList<>();
-        dfs(root, 0, ans);
+        List<List<Integer>> ans=new ArrayList<>();
+        if(root==null)  return ans;
+        Queue<TreeNode> q=new LinkedList<>();
+        q.add(root);
+        while(!q.isEmpty()){
+            List<Integer> tmp=new ArrayList<>();
+            int n=q.size();
+            for(int i=0;i<n;i++){
+                TreeNode curr=q.poll();
+                tmp.add(curr.val);
+                if(curr.left!=null) q.add(curr.left);
+                if(curr.right!=null) q.add(curr.right);
+            }
+            ans.add(tmp);
+
+        }
         return ans;
+        
     }
 }
