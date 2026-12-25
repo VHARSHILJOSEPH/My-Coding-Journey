@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0812-largest-triangle-area](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0877-stone-game) |
@@ -558,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0094-binary-tree-inorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/1992-find-all-groups-of-farmland) |
@@ -571,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0102-binary-tree-level-order-traversal) |
 | [0301-remove-invalid-parentheses](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/1992-find-all-groups-of-farmland) |
@@ -631,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
