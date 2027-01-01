@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0367-valid-perfect-square) |
 | [0633-sum-of-square-numbers](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0704-binary-search) |
@@ -805,4 +806,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/VHARSHILJOSEPH/My-Coding-Journey/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
