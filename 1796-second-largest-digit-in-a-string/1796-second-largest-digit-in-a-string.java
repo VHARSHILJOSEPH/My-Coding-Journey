@@ -1,19 +1,25 @@
 class Solution {
     public int secondHighest(String s) {
        TreeSet<Integer> descTs = new TreeSet<>(Collections.reverseOrder());
+       int max1=-1;
+       int max2=-1;
        for(char ch:s.toCharArray()){
-        if(ch>='0' && ch<='9'){
-            descTs.add(ch-'0');
+        if(ch >= '0' && ch <= '9'){
+            int dig = ch - '0';
+            if (dig > max1) {
+                max2 = max1;
+                max1 = dig;
+            }
+            else if(dig < max1 && dig>=max2){
+                max2=dig;
+            }
+
+
+
         }
        }
-       if(descTs.isEmpty()){
-            return -1;
-        }
-        descTs.pollFirst();
-        if(descTs.isEmpty()){
-            return -1;
-        }
-        return descTs.pollFirst();
+       return max2;
+       
     }
        
     
