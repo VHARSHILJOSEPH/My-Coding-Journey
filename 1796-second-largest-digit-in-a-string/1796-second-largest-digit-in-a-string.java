@@ -4,7 +4,9 @@ class Solution {
        int max1=-1;
        int max2=-1;
        for(char ch:s.toCharArray()){
-        if(ch >= '0' && ch <= '9'){
+        if (ch >= 'a' && ch <= 'z') {
+                continue;
+            }
             int dig = ch - '0';
             if (dig > max1) {
                 max2 = max1;
@@ -16,7 +18,7 @@ class Solution {
 
 
 
-        }
+        
        }
        return max2;
        
